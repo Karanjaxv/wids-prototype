@@ -61,7 +61,7 @@ class WIDSDashboard(ctk.CTk):
         self.acc_label = ctk.CTkLabel(self.sidebar, text=f"Model Accuracy:\n{self.accuracy:.2f}%", font=ctk.CTkFont(size=16), text_color="#00FFCC")
         self.acc_label.pack(pady=10)
         
-        self.analyze_btn = ctk.CTkButton(self.sidebar, text="Analyze attack_traffic.pcap", command=self.run_analysis)
+        self.analyze_btn = ctk.CTkButton(self.sidebar, text="Analyze data/attack_traffic.pcap", command=self.run_analysis)
         self.analyze_btn.pack(pady=20)
         
         self.log_box = ctk.CTkTextbox(self.sidebar, width=230, height=350)
@@ -86,10 +86,10 @@ class WIDSDashboard(ctk.CTk):
         self.log("\n[*] Loading PCAP file...")
         
         try:
-            packets = rdpcap("attack_traffic.pcap")
+            packets = rdpcap("data/attack_traffic.pcap")
         except FileNotFoundError:
-            self.log("[!] attack_traffic.pcap not found!")
-            self.analyze_btn.configure(state="normal", text="Analyze attack_traffic.pcap")
+            self.log("[!] data/attack_traffic.pcap not found!")
+            self.analyze_btn.configure(state="normal", text="Analyze data/attack_traffic.pcap")
             return
             
         self.log("[*] Analyzing timestamps...")
@@ -129,7 +129,7 @@ class WIDSDashboard(ctk.CTk):
                         
         self.plot_graph(timeline, rates, attack_points)
         self.log("\n[*] Analysis Complete.")
-        self.analyze_btn.configure(state="normal", text="Analyze attack_traffic.pcap")
+        self.analyze_btn.configure(state="normal", text="Analyze data/attack_traffic.pcap")
 
     def plot_graph(self, timeline, rates, attack_points):
         for widget in self.graph_frame.winfo_children():
