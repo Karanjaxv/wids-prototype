@@ -1,4 +1,6 @@
 __pycache__/
-*.pcap
-*.csv
-wids-env/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
