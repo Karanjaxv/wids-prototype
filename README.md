@@ -23,4 +23,4 @@ A Python-based Wireless Intrusion Detection and Prevention System prototype that
 All wireless traffic capture, packet generation, and deauthentication flood simulations were strictly confined to an isolated, authorized local lab testbed on Kali Linux. No external, public, or unauthorized networks or devices were targeted or monitored.
 
 ## AI Assistant Usage Statement
-AI coding assistants were used to assist with code structuring, debugging file paths, documentation formatting, and reviewing evaluation metrics. All machine learning pipeline logic, feature selection, and testing were verified and understood by the author.
+AI coding assistants were used to assist with code structuring, debugging file path and reviewing evaluation metrics. All machine learning pipeline logic, feature selection, and testing were verified and understood by me.
