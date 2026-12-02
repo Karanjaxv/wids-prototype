@@ -1,0 +1,15 @@
+Model Accuracy: 96.00%
+
+Classification Report:
+               precision    recall  f1-score   support
+
+       Normal       0.97      0.97      0.97       213
+Deauth Attack       0.93      0.93      0.93        87
+
+     accuracy                           0.96       300
+    macro avg       0.95      0.95      0.95       300
+ weighted avg       0.96      0.96      0.96       300
+
+Confusion Matrix:
+[[207   6]
+ [  6  81]]
